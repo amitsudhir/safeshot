@@ -2,7 +2,7 @@
 
 A browser-based screenshot privacy editor.
 
-**Live:** https://safeshot-amitsudhir.vercel.app
+**Live:** https://safeshot-editor.vercel.app
 
 ## Features
 - Local image editing with solid, mosaic, blur, pattern and whiteout redaction.
