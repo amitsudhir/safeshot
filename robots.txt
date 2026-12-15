@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://safeshot-editor.vercel.app/sitemap.xml
